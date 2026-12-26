@@ -2,6 +2,8 @@
 
 This repository builds `fip.bin`, the first file that a Sophgo SG2002 loads from the SD card. It is for the NanoKVM Cube, Lite and PCIe, and uses only pinned public source. One file serves all three boards.
 
+It is a part of Gluur, open source software to see and control a computer from a browser. Gluur replaces closed parts of these boards with open ones, wherever that is possible. For the video parts, see [Open video stack](https://gluur.github.io/docs/project/open-video/).
+
 > [!WARNING]
 > This `fip.bin` has not been run on hardware yet. Test it only on a spare SD card, and keep your working card as the way back. Read the [test plan](notes/test-plan.md) first.
 
