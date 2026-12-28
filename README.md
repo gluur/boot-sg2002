@@ -1,5 +1,9 @@
 # Gluur boot chain for the SG2002
 
+> [!IMPORTANT]
+> **This repository has moved** to [`soc/sg200x/boot`](https://github.com/gluur/gluur/tree/main/soc/sg200x/boot) in `gluur/gluur`, next to the kernel for the same chip.
+> Nothing changes here any more. The releases and the notes stay, and the new place gives the same `fip.bin` as 0.1.1.
+
 This repository builds `fip.bin`, the first file that a Sophgo SG2002 loads from the SD card. It is for the NanoKVM Cube, Lite and PCIe, and uses only pinned public source. One file serves all three boards.
 
 It is a part of Gluur, open source software to see and control a computer from a browser. Gluur replaces closed parts of these boards with open ones, wherever that is possible. For the video parts, see [Open video stack](https://gluur.github.io/docs/project/open-video/).
